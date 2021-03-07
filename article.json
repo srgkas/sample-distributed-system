@@ -1,6 +1,7 @@
 {
   "data": {
     "id": "UID",
-    "type": "articles"
+    "type": "articles",
+    "attributes": {}
   }
 }
